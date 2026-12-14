@@ -1,0 +1,13 @@
+# نظام التشغيل
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# محررات وبيئة تطوير
+.vscode/
+.idea/
+*.log
+
+# ملفات مؤقتة
+*.tmp
+*.bak
